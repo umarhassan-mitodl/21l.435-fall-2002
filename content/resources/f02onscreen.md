@@ -5,8 +5,6 @@ description: This checklist intends to provides a selective annotated reference 
 file: /courses/21l-435-shakespeare-film-and-media-fall-2002/7e697b94dc2657169dd81d93c8ec3bc0_f02onscreen.pdf
 file_size: 238756
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provides the list of films and readings for the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Study Materials
@@ -30,19 +28,19 @@ PDF version ({{% resource_link 5ccf18a7-5043-63b8-9e23-93ef90eb852a "PDF" %}})
 
 Primary Films
 
-> [Reinhardt, Max and William Dieterle](http://www.imdb.com/title/tt0026714/). (1935): VHS, laserdisc.
+> {{% resource_link "1e3f0ea7-552e-444c-ac1c-14ce962ea578" "Reinhardt, Max and William Dieterle" %}}. (1935): VHS, laserdisc.
 > 
-> [Hall, Peter](http://www.imdb.com/title/tt0063297/). (1968): VHS.
+> {{% resource_link "d1e6fd9b-e138-4cc4-8278-ee0aa4191e27" "Hall, Peter" %}}. (1968): VHS.
 > 
-> [Hoffman, Michael](http://www.imdb.com/title/tt0140379/). (1999): VHS, DVD.
+> {{% resource_link "413109f9-e8e3-4a7f-877b-456b2579a8c0" "Hoffman, Michael" %}}. (1999): VHS, DVD.
 
 Related Films
 
-> Weir, Peter. [_Dead Poets' Society_](http://www.imdb.com/title/tt0097165/). (1989)
+> Weir, Peter. {{% resource_link "14943938-2145-4549-8eb8-370115e81fc7" "_Dead Poets' Society_" %}}. (1989)
 > 
-> Noble, Adrian. [_Midsummer Night's Dream_](http://www.imdb.com/title/tt0117043/). (1996)
+> Noble, Adrian. {{% resource_link "a82061c6-f6cf-4dfc-8480-706170e4ce0f" "_Midsummer Night's Dream_" %}}. (1996)
 > 
-> Edzard, Christine. [_Children's Midsummer Night's Dream_](http://www.imdb.com/title/tt0289114/). (2001)
+> Edzard, Christine. {{% resource_link "8cc71446-53f3-4efa-af0e-0ffbd51276f2" "_Children's Midsummer Night's Dream_" %}}. (2001)
 
 Criticism
 
@@ -68,17 +66,17 @@ Criticism
 
 Primary Films
 
-> Olivier, Laurence. [_Henry V_](http://www.imdb.com/title/tt0036910/). (1944): VHS, laserdisc, DVD.
+> Olivier, Laurence. {{% resource_link "9ecc8bb0-97eb-4a25-8fff-bc16a98ad246" "_Henry V_" %}}. (1944): VHS, laserdisc, DVD.
 > 
-> Branagh, Kenneth. [_Henry V_](http://www.imdb.com/title/tt0097499/). (1989): VHS, laserdisc, DVD.
+> Branagh, Kenneth. {{% resource_link "3bfd8199-e812-4e9b-8bf4-3eb9fad959b0" "_Henry V_" %}}. (1989): VHS, laserdisc, DVD.
 > 
-> Van Sant, Gus. [_My Own Private Idaho_](http://www.imdb.com/title/tt0102494/). (1991): VHS, laserdisc.
+> Van Sant, Gus. {{% resource_link "bd776ce6-3a02-4dc3-b599-09411fd98308" "_My Own Private Idaho_" %}}. (1991): VHS, laserdisc.
 
 Related Films
 
 > Giles, David. _Henry IV, Pt. 1; Henry IV, Pt. 2; Henry V._ \[The Shakespeare plays, BBC TV\]. (1979)
 > 
-> Welles, Orson. [_Chimes at Midnight_](http://www.imdb.com/title/tt0059012/). (1966). VHS
+> Welles, Orson. {{% resource_link "ce4b9f4d-d5d4-4f2c-8868-4525926ceb85" "_Chimes at Midnight_" %}}. (1966). VHS
 
 Criticism
 
@@ -104,15 +102,15 @@ Criticism
 
 Primary Films
 
-> Zeffirelli, Franco. [_Taming of the Shrew_](http://www.imdb.com/title/tt0061407/). (1967): VHS, laserdisc, DVD.
+> Zeffirelli, Franco. {{% resource_link "d86e822d-69cb-4c26-956b-4d7f3a6b8eea" "_Taming of the Shrew_" %}}. (1967): VHS, laserdisc, DVD.
 > 
-> Junger, Gil. [_10 Things I Hate About You_](http://www.imdb.com/title/tt0147800/). (1999): VHS, DVD.
+> Junger, Gil. {{% resource_link "19f99c8d-ff52-4f0b-a543-6771754644e1" "_10 Things I Hate About You_" %}}. (1999): VHS, DVD.
 
 Related Films
 
-> Fuller, Sam. [_Taming of the Shrew_](http://www.imdb.com/title/tt0020479/). (1929)
+> Fuller, Sam. {{% resource_link "a723ffd1-b7e3-4eab-97d1-2f73545428c8" "_Taming of the Shrew_" %}}. (1929)
 > 
-> Heckerling, Amy. [_Clueless_](http://www.imdb.com/title/tt0112697/). (1999)
+> Heckerling, Amy. {{% resource_link "3dc92b74-9688-4f0e-81d0-dc3432687c57" "_Clueless_" %}}. (1999)
 
 Criticism
 
@@ -130,19 +128,19 @@ Criticism
 
 Primary Films
 
-> Zeffirelli, Franco. [_Romeo and Juliet_](http://www.imdb.com/title/tt0063518/). (1968)
+> Zeffirelli, Franco. {{% resource_link "d0813c3a-286c-4263-93be-9b2f13db0d3d" "_Romeo and Juliet_" %}}. (1968)
 > 
-> Luhrmann, Baz. [_William Shakespeare's Romeo + Juliet_](http://www.imdb.com/title/tt0117509/). (1996)
+> Luhrmann, Baz. {{% resource_link "31478a90-2fc9-468d-bcf1-f87d9633eeb2" "_William Shakespeare's Romeo + Juliet_" %}}. (1996)
 > 
-> Madden, John. [_Shakespeare in Love_](http://www.imdb.com/title/tt0138097/). (1998)
+> Madden, John. {{% resource_link "7b5e22a4-f9bd-41b7-ae24-30b9f9df0351" "_Shakespeare in Love_" %}}. (1998)
 
 Related Films
 
-> Cukor, George. [_Romeo and Juliet_](http://www.imdb.com/title/tt0028203/). (1936)
+> Cukor, George. {{% resource_link "5a922249-d324-4b2f-9bfe-142ac9e81cdc" "_Romeo and Juliet_" %}}. (1936)
 > 
-> Castellani, Renato. [_Romeo and Juliet_](http://www.imdb.com/title/tt0047029/). (1954)
+> Castellani, Renato. {{% resource_link "20f7da36-d4b8-4194-903b-bc2963c4f328" "_Romeo and Juliet_" %}}. (1954)
 > 
-> Wise, Robert. [West Side Story](http://www.imdb.com/title/tt0055614/). (1961)
+> Wise, Robert. {{% resource_link "4c9ec895-1add-4976-a887-6ecc89df5f41" "West Side Story" %}}. (1961)
 
 Criticism
 
@@ -164,25 +162,25 @@ Criticism
 
 Primary Films
 
-> Olivier, Laurence. [_Hamlet_](http://www.imdb.com/title/tt0040416/). (1948)
+> Olivier, Laurence. {{% resource_link "4da4a6f7-06ee-4029-8992-5611aaa99954" "_Hamlet_" %}}. (1948)
 > 
-> Almereyda, Michael. [_Hamlet_](http://www.imdb.com/title/tt0171359/). (2000)
+> Almereyda, Michael. {{% resource_link "a3d5da2c-6736-4c8f-b993-d88e843f000a" "_Hamlet_" %}}. (2000)
 
 Related Films
 
-> Gade, Svend. [_Hamlet_](http://www.imdb.com/title/tt0012249/). (1920)
+> Gade, Svend. {{% resource_link "6f694b59-af10-4c3b-b844-5598ff940a05" "_Hamlet_" %}}. (1920)
 > 
-> Gielgud, John. [_Hamlet_](http://www.imdb.com/title/tt0058175/). (1964) \["electronovision" version of 1964 stage production\]
+> Gielgud, John. {{% resource_link "d74b076a-abac-49f0-b45a-b6238795e535" "_Hamlet_" %}}. (1964) \["electronovision" version of 1964 stage production\]
 > 
-> Kozintsev, Grigorii. [_Hamlet_](http://www.imdb.com/title/tt0058175/). (1964)
+> Kozintsev, Grigorii. {{% resource_link "d74b076a-abac-49f0-b45a-b6238795e535" "_Hamlet_" %}}. (1964)
 > 
-> Richardson, Tony. [_Hamlet_](http://www.imdb.com/title/tt0064400/). (1969)
+> Richardson, Tony. {{% resource_link "ab9d862d-5f75-4258-8f3b-384e9e3ab4eb" "_Hamlet_" %}}. (1969)
 > 
-> Lyth, Ragnar. [_Hamlet_](http://us.imdb.com/title/tt0088293/). (1982)
+> Lyth, Ragnar. {{% resource_link "a29e06f0-710c-4a6d-a1e0-1fee56318817" "_Hamlet_" %}}. (1982)
 > 
-> Zeffirelli, Franco. [_Hamlet_](http://www.imdb.com/title/tt0099726/). (1990)
+> Zeffirelli, Franco. {{% resource_link "22b6fb26-f557-4ebb-990c-f92b7361a7d2" "_Hamlet_" %}}. (1990)
 > 
-> Branagh, Kenneth. [_Hamlet_](http://www.imdb.com/title/tt0116477/). (1996)
+> Branagh, Kenneth. {{% resource_link "66169080-8dd6-435e-897e-a02d50906a11" "_Hamlet_" %}}. (1996)
 
 Criticism
 
@@ -206,13 +204,13 @@ Criticism
 
 Primary Films
 
-> Loncraine, Richard. [_Richard III_](http://www.imdb.com/title/tt0114279/). (1996)
+> Loncraine, Richard. {{% resource_link "c29b4d18-bb24-4c66-a647-0e712aaae13b" "_Richard III_" %}}. (1996)
 > 
-> Pacino, Al. _[Looking for Richard](http://www.imdb.com/title/tt0116913/)._ (1996)
+> Pacino, Al. _{{% resource_link "d0738fc3-2bb1-4650-99da-731be5b454f8" "Looking for Richard" %}}._ (1996)
 
 Related Films
 
-> Olivier, Laurence. [_Richard III_](http://www.imdb.com/title/tt0049674/). (1953
+> Olivier, Laurence. {{% resource_link "9ea44a2e-e332-4d89-a596-392ed3bceb52" "_Richard III_" %}}. (1953
 
 Criticism
 ---------
@@ -231,11 +229,11 @@ Criticism
 
 Primary Films
 
-> Taymor, Julie. [_Titus_](http://www.imdb.com/title/tt0120866/). (1999)
+> Taymor, Julie. {{% resource_link "12130078-a904-46bc-8c04-8e83fa3cecae" "_Titus_" %}}. (1999)
 
 Related Films
 
-> Howell, Jane. [_Titus Andronicus_](http://www.imdb.com/title/tt0090178/). (1985)
+> Howell, Jane. {{% resource_link "4c13ecb2-0b1f-4288-b04f-0c31b81916ca" "_Titus Andronicus_" %}}. (1985)
 
 Criticism
 
@@ -247,17 +245,17 @@ Criticism
 
 Primary Films
 
-> Elliott, Michael. [_King Lear_](http://www.imdb.com/title/tt0087561/). (1984)
+> Elliott, Michael. {{% resource_link "02bc33e5-b89f-4476-bcbc-8d93c8786282" "_King Lear_" %}}. (1984)
 > 
-> Godard, Jean-Luc. [_King Lear_](http://www.imdb.com/title/tt0093349/). (1987)
+> Godard, Jean-Luc. {{% resource_link "7a8f9542-faf9-40d5-9253-9a16416afc20" "_King Lear_" %}}. (1987)
 
 Related Films
 
-> Kozintsev, Grigorii. [_King Lear_](http://www.imdb.com/title/tt0064553/). (1970)
+> Kozintsev, Grigorii. {{% resource_link "b0b10116-fb19-47b5-ab0b-01762a84743a" "_King Lear_" %}}. (1970)
 > 
-> Brook, Peter. [_King Lear_](http://www.imdb.com/title/tt0067306/). (1971)
+> Brook, Peter. {{% resource_link "89dac21c-1337-4876-bb50-22a430dc50e8" "_King Lear_" %}}. (1971)
 > 
-> Kurosawa, Akira. [_Ran_](http://www.imdb.com/title/tt0089881/). (1985)
+> Kurosawa, Akira. {{% resource_link "6eb3a3da-e1cf-48f4-bd81-4b3b4d3c1e61" "_Ran_" %}}. (1985)
 
 Criticism
 
@@ -273,15 +271,15 @@ Criticism
 
 Primary Films
 
-> Mazursky, Paul. [_Tempest_](http://www.imdb.com/title/tt0084776/). (1982)
+> Mazursky, Paul. {{% resource_link "6399ee4a-1a76-48fa-b826-9938ff815874" "_Tempest_" %}}. (1982)
 > 
-> Greenaway, Peter. [_Prospero's Books_](http://www.imdb.com/title/tt0102722/). (1991)
+> Greenaway, Peter. {{% resource_link "1f52e5a0-8ccd-40ce-9d27-9459c7547ebd" "_Prospero's Books_" %}}. (1991)
 
 Related Films
 
-> Jarman, Derek. [_The Tempest_](http://www.imdb.com/title/tt0081613/). (1979)
+> Jarman, Derek. {{% resource_link "a48cc17e-4f3b-44ea-949c-d44e3886d058" "_The Tempest_" %}}. (1979)
 > 
-> Wilcox, Fred M. [_Forbidden Planet_](http://www.imdb.com/title/tt0049223/). (1956)
+> Wilcox, Fred M. {{% resource_link "9fac42ce-02cf-4412-94d1-4aca57d37c4f" "_Forbidden Planet_" %}}. (1956)
 
 Criticism
 
@@ -293,7 +291,7 @@ Criticism
 > 
 > Donaldson, Peter. "Shakespeare in the Age of Mechanical Reproduction: Sexual and Electronic Magic in _Prospero's Books._" In _Shakespeare the Movie: Popularizing the plays on Film, TV and Video._ Edited by Lynda E. Boose and Richard Burt. New York, NY: Routledge, 1997, pp. 169-185. ISBN: 9780415165853.
 > 
-> Donaldson, Peter. "Digital Archives and Sibylline Fragments: _The Tempest_ and the End of Books." [Postmodern Culture](http://muse.jhu.edu/journals/postmodern_culture/) 8.2 (Jan., 1998). Special Issue on Film.
+> Donaldson, Peter. "Digital Archives and Sibylline Fragments: _The Tempest_ and the End of Books." {{% resource_link "12d5221c-f0dd-4a85-a129-0446ee5a65e1" "Postmodern Culture" %}} 8.2 (Jan., 1998). Special Issue on Film.
 > 
 > Fuller, Mary. "Forgetting the _Aeneid._" _American Literary History_ (Summer, 1992): 517-38.
 > 

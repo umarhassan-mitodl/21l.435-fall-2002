@@ -5,8 +5,6 @@ description: This syllabus provides information on course meeting times, class s
 file: /courses/21l-435-shakespeare-film-and-media-fall-2002/18499d51fcffb5222a4c67b459a824c7_f02syllabus.pdf
 file_size: 152153
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile
